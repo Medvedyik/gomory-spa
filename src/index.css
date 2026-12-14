@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+/* ---------- Simplex tables ---------- */
+.lp-table {
+  border-collapse: collapse;
+}
+.lp-table th,
+.lp-table td {
+  border: 1px solid var(--color-stone-300);
+  padding: 0.4rem 0.6rem;
+  text-align: center;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+html.dark .lp-table th,
+html.dark .lp-table td {
+  border-color: var(--color-stone-700);
+}
+.lp-table thead th {
+  background: var(--color-stone-100);
+  font-weight: 600;
+}
+html.dark .lp-table thead th {
+  background: var(--color-stone-800);
+}
+.lp-table tbody tr:last-child td {
+  background: var(--color-stone-50);
+}
+html.dark .lp-table tbody tr:last-child td {
+  background: color-mix(in oklab, var(--color-stone-900) 70%, transparent);
+}
+.lp-table td.cell-hl,
+.lp-table th.cell-hl {
+  background: var(--color-amber-100);
+}
+html.dark .lp-table td.cell-hl,
+html.dark .lp-table th.cell-hl {
+  background: color-mix(in oklab, var(--color-amber-500) 16%, transparent);
+}
+.lp-table .katex {
+  font-size: 1.03em;
+}
+
+/* ---------- Thin scrollbars for wide tables ---------- */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-stone-400) transparent;
+}
+.scroll-thin::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--color-stone-300);
+  border-radius: 999px;
+}
+html.dark .scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--color-stone-600);
+}
+
+/* Keep KaTeX from overflowing long explanation lines */
+.katex {
+  padding: 0 0.06em;
+}

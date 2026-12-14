@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Калькулятор целочисленной задачи линейного программирования методом Гомори: точные дроби, симплекс-таблицы, отсечения и двойственный симплекс."
+    />
+    <title>Калькулятор метода Гомори — целочисленная задача ЛП</title>
+    <script>
+      // Theme bootstrap: apply saved (or system) theme before first paint to avoid FOUC.
+      try {
+        var t = localStorage.getItem('gomory-theme');
+        if (
+          t === 'dark' ||
+          (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        ) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        /* no-op */
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
