@@ -276,8 +276,7 @@ export default function App() {
         style={{ paddingBottom: 'max(0.75rem, env(safe-area-inset-bottom))' }}
       >
         <p className="px-4 text-center text-xs text-stone-500 dark:text-stone-400">
-          Точная арифметика в дробях (fraction.js) • Формулы: KaTeX • Вычисления выполняются
-          локально в браузере
+          Калькулятор метода Гомори • Gomory-SPA
         </p>
       </footer>
     </div>

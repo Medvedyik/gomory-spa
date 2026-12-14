@@ -83,8 +83,7 @@ export function DimensionControls({
         onChange={onColsChange}
       />
       <p className="text-xs leading-relaxed text-stone-500 dark:text-stone-400">
-        Размеры любые разумные ({minRows} ≤ m ≤ {maxRows}, {minCols} ≤ n ≤ {maxCols}). При
-        изменении размеров введённые значения сохраняются, новые ячейки заполняются нулями.
+        Размеры ({minRows} ≤ m ≤ {maxRows}, {minCols} ≤ n ≤ {maxCols}).
       </p>
     </div>
   );
